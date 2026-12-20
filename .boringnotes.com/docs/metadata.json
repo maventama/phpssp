@@ -1,0 +1,29 @@
+{
+  "lastDocumented": "2026-07-19T04:03:11.473Z",
+  "files": {
+    "composer.lock": "-y8p5u",
+    "app/middleware/InputSanitizer.php": "9o0b5b",
+    "app/middleware/RateLimiter.php": "-9vncej",
+    "app/library/Database.php": "qpyk8g",
+    "app/library/CSRF.php": "8nzmeb",
+    "app/library/Router.php": "6kl7ei",
+    "app/models/Model.php": "-r923k0",
+    "app/models/UserModel.php": "v4midb",
+    "app/config.php": "-kas4rp",
+    "app/helper.php": "-by7pjp",
+    "app/controllers/HomeController.php": "-9zcli4",
+    "app/controllers/Controller.php": "-d1tr69",
+    "LICENSE": "-j3tus5",
+    "readme.md": "-gyqstr",
+    "public/index.php": "-yro0t1",
+    "public/css/output.css": "kangws",
+    ".gitignore": "-vcvm6h",
+    "package-lock.json": "-o0icix",
+    "package.json": "-g44rk6",
+    ".env.example": "-7dnngn",
+    "views/home.php": "-yo7m77",
+    "views/styles/input.css": "49g3y5",
+    "routes/web.php": "-8g3c87",
+    "composer.json": "-3lajvq"
+  }
+}
